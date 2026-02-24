@@ -1,0 +1,25 @@
+{
+  "name": "dropshipshop",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.2.1",
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "dev:storefront": "pnpm --filter @apps/storefront dev",
+    "dev:medusa": "pnpm --filter @apps/medusa dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "format": "turbo run format",
+    "db:up": "docker compose up -d postgres",
+    "db:down": "docker compose down",
+    "seed": "pnpm --filter @apps/medusa seed",
+    "feed:import:csv": "pnpm --filter @apps/medusa feed:import -- --source=./data/sample-feed.csv --format=csv --mapping=./config/feed-mapping.json",
+    "feed:import:xml": "pnpm --filter @apps/medusa feed:import -- --source=./data/sample-feed.xml --format=xml --mapping=./config/feed-mapping.json",
+    "feed:sync": "pnpm --filter @apps/medusa feed:sync -- --source=./data/sample-feed.csv --format=csv --mapping=./config/feed-mapping.json"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.12",
+    "typescript": "^5.6.3"
+  }
+}

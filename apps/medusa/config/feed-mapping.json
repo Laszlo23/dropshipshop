@@ -1,0 +1,12 @@
+{
+  "sku": ["sku", "variant_sku", "id"],
+  "title": ["title", "name", "product_name"],
+  "description": ["description", "body", "product_description"],
+  "category": ["category", "collection", "type"],
+  "handle": ["handle", "slug"],
+  "variant_title": ["variant_title", "size", "option_value"],
+  "price": ["price", "amount", "unit_price"],
+  "currency": ["currency", "currency_code"],
+  "stock": ["stock", "inventory", "quantity"],
+  "images": ["images", "image_urls", "image"]
+}

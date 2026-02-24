@@ -1,0 +1,26 @@
+<products>
+  <product>
+    <sku>VB-ROSE-001</sku>
+    <title>Velvet Bloom Mini</title>
+    <description>Beginners mini vibe</description>
+    <category>Vibrators</category>
+    <handle>velvet-bloom-mini</handle>
+    <variant_title>Rose</variant_title>
+    <price>39.99</price>
+    <currency>usd</currency>
+    <stock>24</stock>
+    <images>https://images.unsplash.com/photo-1521572163474-6864f9cf17ab</images>
+  </product>
+  <product>
+    <sku>VB-BLK-001</sku>
+    <title>Velvet Bloom Mini</title>
+    <description>Beginners mini vibe</description>
+    <category>Vibrators</category>
+    <handle>velvet-bloom-mini</handle>
+    <variant_title>Obsidian</variant_title>
+    <price>41.99</price>
+    <currency>usd</currency>
+    <stock>16</stock>
+    <images>https://images.unsplash.com/photo-1523381210434-271e8be1f52b</images>
+  </product>
+</products>
